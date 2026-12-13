@@ -51,32 +51,6 @@ The main purpose of this project is to understand how frontend forms, backend pr
 
 These components work together to host and run the dynamic web application on an AWS EC2 instance.
 
-## 📸 Project Screenshots
-
-### 1️⃣ Signup Form
-
-The signup page allows users to enter their personal information, including name, email, website, comment, and gender.
-
-![Signup Form](screenshots/signup-form.png)
-
-### 2️⃣ Successful Form Submission
-
-After submitting the form, PHP processes the information and displays a success message along with the submitted details.
-
-![Successful Submission](screenshots/submission-success.png)
-
-### 3️⃣ AWS EC2 Server Configuration
-
-The screenshot shows the Linux terminal commands used to update the server, install the required packages, start services, and clone the GitHub repository.
-
-![AWS EC2 Setup](screenshots/ec2-setup-history.png)
-
-### 4️⃣ PHP MySQL Connector Installation
-
-The PHP MySQL Native Driver (`mysqlnd`) is installed to enable communication between PHP and the MariaDB database.
-
-![PHP MySQL Connector](screenshots/php-mysql-connector.png)
-
 ## 🗄️ Database Information
 
 | Details | Description |
@@ -129,7 +103,7 @@ Through this project, I gained practical experience in:
 
 ## ✅ Conclusion
 
-This project demonstrates the successful implementation of a PHP-based dynamic web application using the LEMP stack.
+This project demonstrates the implementation of a PHP-based dynamic web application using the LEMP stack.
 
 It helped me understand the integration of frontend development, backend programming, database management, Linux server configuration, and AWS cloud deployment.
 
