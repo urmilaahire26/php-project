@@ -1,71 +1,146 @@
-🌐 PHP Web Form Submission & Database Integration
-A dynamic signup application built with the LEMP stack and deployed on an AWS EC2 Linux server. Users submit their details through an HTML form; PHP processes the form and stores the information in a MariaDB database.
-📌 Project Overview
-This project demonstrates how a web form, PHP backend, database, and web server work together. Nginx serves the application, PHP-FPM executes PHP scripts, and MariaDB stores submitted records.
-🛠️ Technology Stack
-- Linux (Amazon Linux 2023): Server operating system
-- Nginx: Web server
-- PHP / PHP-FPM: Server-side form processing
-- MariaDB: Database
-- PHP MySQL Native Driver (mysqlnd): PHP-to-database connectivity
-- HTML: Signup form interface
-- Git & GitHub: Source code management
-- AWS EC2: Cloud hosting
-🔄 Application Flow
-1. A user opens signup.html in a browser.
-2. The user enters their name, email, website, comment, and gender.
-3. The form sends the information to submit.php.
-4. PHP processes the submitted data and communicates with MariaDB.
-5. The record is stored in the users table in the FCT database.
-6. The application displays a submission result.
-📸 Screenshots
-📝 Signup Form
+# 🌐 PHP Web Form Submission & Database Integration
 
-✅ Successful Form Submission
+A dynamic web application developed using the **LEMP Stack (Linux, Nginx, MariaDB, PHP)** and deployed on an AWS EC2 Linux server.
 
-☁️ AWS EC2 Server Setup
-The terminal history below shows the package installation, service setup, and cloning of the project repository.
+This project allows users to submit their information through a signup form. PHP processes the submitted information and stores it in a MariaDB database.
 
-🔌 PHP MySQL Connector Installation
-The screenshot shows the successful installation of the PHP MySQL Native Driver package on Amazon Linux.
+---
 
-🚀 Deployment Summary
-The application was deployed on an AWS EC2 instance using these main steps:
-1. Updated the Linux package repositories and installed Nginx, MariaDB, PHP, and Git.
-2. Started and enabled the Nginx, MariaDB, and PHP-FPM services.
-3. Cloned the project repository into /usr/share/nginx/html.
-4. Created the FCT database and the users table in MariaDB.
-5. Installed the PHP MySQL Native Driver package (php8.5-mysqlnd) to enable PHP database connectivity.
-6. Opened the signup page through the EC2 instance's public IP address.
-Application directory: /usr/share/nginx/html/php-project
+## 📌 Project Overview
 
-Signup page path: /php-project/signup.html
-To access your own deployment, use http://<EC2-PUBLIC-IP>/php-project/signup.html and replace the placeholder with your instance's current public IP. The screenshots show the deployment as it appeared when they were captured.
+The main purpose of this project is to understand how frontend forms, backend processing, database connectivity, and web servers work together to build a dynamic web application.
 
-🗄️ Database Structure
-Database: FCT
-Table: users
-Column	Description
-id	Auto-incremented record identifier
-name	User's name
-email	User's email address
-website	Website URL
-comment	User's comment
-gender	Selected gender
+## 🛠️ Technologies Used
 
+- 🐧 **Linux (Amazon Linux 2023)** – Operating system
+- 🌐 **Nginx** – Web server
+- 🐘 **PHP** – Backend programming
+- 🗄️ **MariaDB** – Database management
+- 🔌 **PHP MySQL Native Driver (mysqlnd)** – Database connectivity
+- 🎨 **HTML** – Frontend development
+- ☁️ **AWS EC2** – Cloud hosting
+- 📂 **Git & GitHub** – Version control
 
-🎓 Learning Outcomes
-- Configuring a Linux-based EC2 server
-- Installing and managing Nginx, MariaDB, and PHP-FPM
-- Deploying application code from GitHub
-- Creating a database and table in MariaDB
-- Connecting PHP with a MySQL-compatible database using mysqlnd
-- Testing form submission and checking stored records
-🔮 Possible Improvements
-- Add stronger server-side input validation and error handling.
-- Use prepared statements for database queries.
-- Add duplicate-email checks and record update/delete features.
-- Improve the form styling and configure HTTPS.
-Project category: Web Development & Database Integration
-Architecture: LEMP (Linux, Nginx, MariaDB, PHP)
-Deployment platform: AWS EC2
+## 📝 Application Features
+
+- User-friendly signup form.
+- Collects Name, Email, Website, Comment, and Gender.
+- PHP-based form submission and processing.
+- Stores submitted information in MariaDB.
+- Displays a successful submission message.
+- Database record verification.
+
+## 🔄 How the Application Works
+
+1. The user opens the signup form in a web browser.
+2. The user enters the required information.
+3. The form sends the data to the PHP backend (`submit.php`).
+4. PHP processes the submitted information.
+5. PHP communicates with MariaDB using the MySQL Native Driver.
+6. The information is stored in the `users` table.
+7. The application displays the submission result.
+
+## 🏗️ LEMP Stack Architecture
+
+**LEMP stands for:**
+
+- **L** – Linux
+- **E** – Nginx
+- **M** – MariaDB
+- **P** – PHP
+
+These components work together to host and run the dynamic web application on an AWS EC2 instance.
+
+## 📸 Project Screenshots
+
+### 1️⃣ Signup Form
+
+The signup page allows users to enter their personal information, including name, email, website, comment, and gender.
+
+![Signup Form](screenshots/signup-form.png)
+
+### 2️⃣ Successful Form Submission
+
+After submitting the form, PHP processes the information and displays a success message along with the submitted details.
+
+![Successful Submission](screenshots/submission-success.png)
+
+### 3️⃣ AWS EC2 Server Configuration
+
+The screenshot shows the Linux terminal commands used to update the server, install the required packages, start services, and clone the GitHub repository.
+
+![AWS EC2 Setup](screenshots/ec2-setup-history.png)
+
+### 4️⃣ PHP MySQL Connector Installation
+
+The PHP MySQL Native Driver (`mysqlnd`) is installed to enable communication between PHP and the MariaDB database.
+
+![PHP MySQL Connector](screenshots/php-mysql-connector.png)
+
+## 🗄️ Database Information
+
+| Details | Description |
+|---|---|
+| Database Name | `FCT` |
+| Table Name | `users` |
+| Primary Key | `id` |
+| Storage | MariaDB |
+
+**Database Fields:**
+
+- `id` – Unique record ID
+- `name` – User's name
+- `email` – Email address
+- `website` – Website URL
+- `comment` – User comment
+- `gender` – Selected gender
+
+## ☁️ AWS Deployment
+
+The application was deployed on an AWS EC2 Linux instance.
+
+**Application directory:**
+
+`/usr/share/nginx/html/php-project`
+
+**Application URL format:**
+
+`http://YOUR-EC2-PUBLIC-IP/php-project/signup.html`
+
+## 🎓 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Linux server administration.
+- Installing and configuring Nginx, PHP, and MariaDB.
+- Working with PHP and HTML forms.
+- Database creation and management.
+- PHP and MariaDB connectivity.
+- Deploying web applications on AWS EC2.
+- Using Git and GitHub for project management.
+
+## 🔮 Future Enhancements
+
+- Improve the signup form using CSS.
+- Add input validation and error handling.
+- Implement secure database queries using prepared statements.
+- Add update and delete functionality.
+- Configure HTTPS for secure communication.
+
+## ✅ Conclusion
+
+This project demonstrates the successful implementation of a PHP-based dynamic web application using the LEMP stack.
+
+It helped me understand the integration of frontend development, backend programming, database management, Linux server configuration, and AWS cloud deployment.
+
+---
+
+### 👩‍💻 Project Information
+
+- **Project Category:** Web Development & Database Integration
+- **Architecture:** LEMP Stack
+- **Backend:** PHP
+- **Frontend:** HTML
+- **Database:** MariaDB
+- **Web Server:** Nginx
+- **Cloud Platform:** AWS EC2
