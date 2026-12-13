@@ -1,133 +1,71 @@
-# PHP-Based Web Form Submission and Database Integration
+🌐 PHP Web Form Submission & Database Integration
+A dynamic signup application built with the LEMP stack and deployed on an AWS EC2 Linux server. Users submit their details through an HTML form; PHP processes the form and stores the information in a MariaDB database.
+📌 Project Overview
+This project demonstrates how a web form, PHP backend, database, and web server work together. Nginx serves the application, PHP-FPM executes PHP scripts, and MariaDB stores submitted records.
+🛠️ Technology Stack
+- Linux (Amazon Linux 2023): Server operating system
+- Nginx: Web server
+- PHP / PHP-FPM: Server-side form processing
+- MariaDB: Database
+- PHP MySQL Native Driver (mysqlnd): PHP-to-database connectivity
+- HTML: Signup form interface
+- Git & GitHub: Source code management
+- AWS EC2: Cloud hosting
+🔄 Application Flow
+1. A user opens signup.html in a browser.
+2. The user enters their name, email, website, comment, and gender.
+3. The form sends the information to submit.php.
+4. PHP processes the submitted data and communicates with MariaDB.
+5. The record is stored in the users table in the FCT database.
+6. The application displays a submission result.
+📸 Screenshots
+📝 Signup Form
 
-## 📌 Project Overview
+✅ Successful Form Submission
 
-This project is a PHP-based web application that allows users to submit their information through a signup form and stores the submitted data in a MariaDB database. Nginx is used as the web server to host the application.
+☁️ AWS EC2 Server Setup
+The terminal history below shows the package installation, service setup, and cloning of the project repository.
 
-The project demonstrates how frontend forms, server-side PHP processing, and database connectivity work together to build a dynamic web application.
+🔌 PHP MySQL Connector Installation
+The screenshot shows the successful installation of the PHP MySQL Native Driver package on Amazon Linux.
 
-## 🎯 Objectives
+🚀 Deployment Summary
+The application was deployed on an AWS EC2 instance using these main steps:
+1. Updated the Linux package repositories and installed Nginx, MariaDB, PHP, and Git.
+2. Started and enabled the Nginx, MariaDB, and PHP-FPM services.
+3. Cloned the project repository into /usr/share/nginx/html.
+4. Created the FCT database and the users table in MariaDB.
+5. Installed the PHP MySQL Native Driver package (php8.5-mysqlnd) to enable PHP database connectivity.
+6. Opened the signup page through the EC2 instance's public IP address.
+Application directory: /usr/share/nginx/html/php-project
 
-- Develop a signup form using HTML.
-- Process form submissions using PHP.
-- Connect PHP with MariaDB using a compatible MySQL database connector.
-- Store user information in a database.
-- Display a success message after successful form submission.
-- Verify stored records using SQL queries.
+Signup page path: /php-project/signup.html
+To access your own deployment, use http://<EC2-PUBLIC-IP>/php-project/signup.html and replace the placeholder with your instance's current public IP. The screenshots show the deployment as it appeared when they were captured.
 
-## 🛠️ Technologies Used
+🗄️ Database Structure
+Database: FCT
+Table: users
+Column	Description
+id	Auto-incremented record identifier
+name	User's name
+email	User's email address
+website	Website URL
+comment	User's comment
+gender	Selected gender
 
-- **HTML** – Structures the signup form.
-- **PHP** – Handles form submissions and database operations.
-- **MariaDB** – Stores user information.
-- **Nginx** – Serves the web application.
-- **MySQL-compatible PHP Connector** – Enables PHP-to-MariaDB communication.
-- **Linux** – Provides the server environment.
-- **SQL** – Retrieves and verifies stored records.
 
-## 📝 Input Fields
-
-The signup form collects the following information:
-
-- Name
-- Email
-- Website URL
-- Comment
-- Gender (Female, Male, or Other)
-
-## ⚙️ How It Works
-
-1. The user opens the signup website in a web browser.
-2. The user enters the required information into the form.
-3. The form submits the data to the PHP backend.
-4. PHP processes the submitted information.
-5. The database connector enables PHP to communicate with MariaDB.
-6. The submitted information is inserted into the `users` table in the `FCT` database.
-7. The website displays a success message and the submitted information.
-8. The saved records are verified using SQL queries.
-
-## 🗄️ Database Verification
-
-The application uses the `FCT` database and the `users` table.
-
-The following SQL commands were used to verify the stored records:
-
-```sql
-USE FCT;
-
-SELECT * FROM users;
-```
-
-The table contains the following columns:
-
-| Column | Description |
-|---|---|
-| `id` | Unique record identifier |
-| `name` | User's name |
-| `email` | User's email address |
-| `website` | User's website URL |
-| `comment` | User's comment |
-| `gender` | Selected gender |
-
-## 📸 Project Output
-
-### 1. Signup Form
-
-The website provides a form where users can enter their name, email, website, comment, and gender.
-
-### 2. Successful Form Submission
-
-After submitting the form, the website displays the message:
-
-**"New record created successfully!"**
-
-The submitted information is displayed on the result page.
-
-### 3. Database Output
-
-The MariaDB terminal displays the records stored in the `users` table using the `SELECT * FROM users;` query.
-
-These outputs demonstrate successful form submission and database integration.
-
-## 🚀 Key Features
-
-- Simple and user-friendly signup form.
-- PHP-based server-side form processing.
-- Integration with MariaDB.
-- Automatic storage of submitted information.
-- Success message after submission.
-- SQL-based verification of database records.
-- Deployment using the Nginx web server.
-
-## 📚 Learning Outcomes
-
-Through this project, I gained practical experience in:
-
-- Configuring a Linux-based web server environment.
-- Working with PHP for server-side programming.
-- Connecting PHP applications to MariaDB.
-- Creating and querying database tables.
-- Handling HTML form submissions.
-- Testing web applications and verifying database operations.
-
-## 🔮 Future Enhancements
-
-- Add input validation and error handling.
-- Implement duplicate email detection.
-- Add functionality to update and delete records.
-- Improve the user interface with CSS.
-- Configure HTTPS for secure communication.
-- Implement secure database queries using prepared statements.
-
-## ✅ Conclusion
-
-This project successfully demonstrates the development of a PHP-based web application integrated with MariaDB and hosted using Nginx. User information submitted through the signup form is processed by PHP, stored in the database, and verified through SQL queries.
-
-The project strengthened my practical understanding of web development, server configuration, database connectivity, and application testing.
-
----
-
-**Project Category:** Web Development and Database Integration  
-**Backend:** PHP  
-**Database:** MariaDB  
-**Web Server:** Nginx
+🎓 Learning Outcomes
+- Configuring a Linux-based EC2 server
+- Installing and managing Nginx, MariaDB, and PHP-FPM
+- Deploying application code from GitHub
+- Creating a database and table in MariaDB
+- Connecting PHP with a MySQL-compatible database using mysqlnd
+- Testing form submission and checking stored records
+🔮 Possible Improvements
+- Add stronger server-side input validation and error handling.
+- Use prepared statements for database queries.
+- Add duplicate-email checks and record update/delete features.
+- Improve the form styling and configure HTTPS.
+Project category: Web Development & Database Integration
+Architecture: LEMP (Linux, Nginx, MariaDB, PHP)
+Deployment platform: AWS EC2
